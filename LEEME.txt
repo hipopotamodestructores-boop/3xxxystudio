@@ -1,0 +1,7 @@
+3XXX*Y DAW
+
+Publicar: subí el CONTENIDO de la carpeta dist a un hosting estático con HTTPS.
+Probar en tu compu (requiere Node.js): npm start
+Sin Node: python -m http.server 8080 --directory dist  y abrí http://localhost:8080
+El micrófono solo funciona con HTTPS o en localhost.
+Los proyectos se guardan en el navegador de cada visitante (no hay servidor).
